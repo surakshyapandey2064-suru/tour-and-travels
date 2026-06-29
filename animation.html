@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nepal Travel Hero Slideshow</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            overflow:hidden;
+        }
+
+        /* Hero Section */
+        .hero{
+            width:100%;
+            height:100vh;
+            position:relative;
+        }
+
+        /* Slides */
+        .slide{
+            position:absolute;
+            width:100%;
+            height:100%;
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            opacity:0;
+            animation:slideshow 12s infinite;
+        }
+
+        /* Dark Overlay */
+        .slide::before{
+            content:"";
+            position:absolute;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.45);
+            top:0;
+            left:0;
+        }
+
+        /* Content */
+        .content{
+            position:relative;
+            color:white;
+            z-index:1;
+        }
+
+        .content h1{
+            font-size:65px;
+            margin-bottom:20px;
+        }
+
+        .content p{
+            font-size:28px;
+            margin-bottom:35px;
+        }
+
+        /* Explore Button */
+        .explore-btn{
+            text-decoration:none;
+            background:#0d6efd;
+            color:white;
+            padding:15px 40px;
+            font-size:24px;
+            border-radius:8px;
+            transition:0.3s;
+        }
+
+        .explore-btn:hover{
+            background:white;
+            color:#0d6efd;
+        }
+
+        /* Slide Background Images */
+
+        .slide1{
+            background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa');
+            animation-delay:0s;
+        }
+
+        .slide2{
+            background-image:url('https://images.unsplash.com/photo-1605640840605-14ac1855827b');
+            animation-delay:4s;
+        }
+
+        .slide3{
+            background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+            animation-delay:8s;
+        }
+
+        /* Slideshow Animation */
+
+        @keyframes slideshow{
+
+            0%{
+                opacity:0;
+            }
+
+            8%{
+                opacity:1;
+            }
+
+            30%{
+                opacity:1;
+            }
+
+            38%{
+                opacity:0;
+            }
+
+            100%{
+                opacity:0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <!-- Slide 1 -->
+        <div class="slide slide1">
+
+            <div class="content">
+                <h1>Explore the beauty of Nepal</h1>
+
+                <p>Plan your perfect trip with us</p>
+
+                <a href="#" class="explore-btn">Explore</a>
+            </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide slide2">
+
+            <div class="content">
+                <h1>Experience Nepal Like Never Before</h1>
+
+                <p>Find adventure, nature, and culture together</p>
+
+                <a href="#" class="explore-btn">Explore</a>
+            </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide slide3">
+
+            <div class="content">
+                <h1>Your Journey Begins Here</h1>
+
+                <p>Travel with comfort and confidence</p>
+
+                <a href="#" class="explore-btn">Explore</a>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

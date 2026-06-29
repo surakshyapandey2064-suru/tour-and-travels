@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TravelSite</div>
+
+        <ul class="nav-links" id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Review</a></li>
+            <li><a href="#">Explore</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Pages</a></li>
+            
+            <li><a href="#" class="login-btn">Login</a></li>
+        </ul>
+        <div class="menu-btn" onclick="toggleMenu()"> 
+            ☰
+        </div>
+    </nav>
+    <script>
+        function toggleMenu (){
+            document.getElementById("menu"). classList.toggle ("active");
+        }
+    </script>
+    
+</body>
+</html>
+
+ 
